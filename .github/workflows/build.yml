@@ -47,11 +47,11 @@ jobs:
           sdkmanager "platforms;android-34" "build-tools;34.0.0"
 
       # 5. إعداد Gradle مع الكاش (عشان البناء يبقى أسرع)
-      - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.5' # متوافق مع AGP 8.5.2
-          cache-disabled: false # تفعيل الكاش
+- name: Setup Gradle
+  uses: gradle/actions/setup-gradle@v4
+  with:
+    gradle-version: '8.7' # تم التعديل هنا ليتوافق مع AGP 8.5.2
+    cache-disabled: false # تفعيل الكاش
 
       # 6. بناء الـ APK (Debug)
       - name: Build Debug APK
